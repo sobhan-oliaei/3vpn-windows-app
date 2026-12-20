@@ -1,0 +1,53 @@
+name: threevpn
+description: "3vpn - subscription VPN client"
+publish_to: 'none'
+version: 1.0.4+5
+
+environment:
+  sdk: ^3.7.0
+  flutter: ">=3.29.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sing_box: ^1.1.1
+  shared_preferences: ^2.5.6
+  url_launcher: ^6.3.3
+  shamsi_date: ^1.1.1
+  flutter_zxing: ^4.2.0
+  # Desktop (Windows) only: tray icon, window control, QR image pick.
+  # Imported only from lib/main_windows.dart / desktop shell so the
+  # Android build stays clean; file_picker is cross-platform.
+  tray_manager: ^0.5.3
+  window_manager: ^0.5.2
+  file_picker: ^13.6.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# sing-box-lx core: adds XHTTP transport, VLESS encryption and AmneziaWG
+# support on top of the standard sing-box core.
+sing_box:
+  core: lx
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/hero.webp
+    - assets/images/tray_icon.ico
+  fonts:
+    - family: Vazirmatn
+      fonts:
+        - asset: assets/fonts/Vazirmatn-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Vazirmatn-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Vazirmatn-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Vazirmatn-ExtraBold.ttf
+          weight: 800

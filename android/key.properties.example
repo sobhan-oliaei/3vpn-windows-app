@@ -1,0 +1,6 @@
+# Copy to key.properties and fill in your release key details.
+# NEVER commit key.properties or the .jks file.
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=3vpn
+storeFile=../3vpn-release.jks
